@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218838503494",
+    "project_id": "plantmanager-463d0",
+    "storage_bucket": "plantmanager-463d0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218838503494:android:85e78afbfdca6347c63a47",
+        "android_client_info": {
+          "package_name": "com.example.plantmanager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAydqvweOeWpcl5xHp3NUtnqBnOyOfAd-Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -5,17 +5,18 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#F4F8F3">
+    android:background="#F7F5EC">
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="My Plants"
+        android:text="🌿 My Plants"
         android:textSize="30sp"
         android:textStyle="bold"
-        android:textColor="#2E7D32"
+        android:textColor="#355E3B"
+        android:gravity="center"
         android:layout_marginTop="24dp"
-        android:layout_marginBottom="16dp"/>
+        android:layout_marginBottom="24dp"/>
 
     <TextView
         android:id="@+id/plantStatus"
@@ -23,7 +24,9 @@
         android:layout_height="wrap_content"
         android:text="Loading plants..."
         android:textSize="16sp"
-        android:textColor="#555555"
+        android:textColor="#496B4C"
+        android:padding="12dp"
+        android:background="#DCE8D7"
         android:layout_marginBottom="16dp"/>
 
     <ListView
@@ -31,8 +34,10 @@
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"
-        android:divider="#DCE5DA"
-        android:dividerHeight="1dp"/>
+        android:divider="#DCE8D7"
+        android:dividerHeight="1dp"
+        android:padding="6dp"
+        android:background="#FFFFFF"/>
 
     <Button
         android:id="@+id/addPlant"
@@ -40,16 +45,18 @@
         android:layout_height="56dp"
         android:text="Add Plant"
         android:textColor="#FFFFFF"
-        android:backgroundTint="#2E7D32"
-        android:layout_marginTop="16dp"/>
+        android:textStyle="bold"
+        android:backgroundTint="#355E3B"
+        android:layout_marginTop="18dp"/>
 
     <Button
         android:id="@+id/logout"
         android:layout_width="match_parent"
         android:layout_height="56dp"
         android:text="Log Out"
-        android:textColor="#FFFFFF"
-        android:backgroundTint="#2E7D32"
-        android:layout_marginTop="8dp"/>
+        android:textColor="#355E3B"
+        android:textStyle="bold"
+        android:backgroundTint="#DCE8D7"
+        android:layout_marginTop="10dp"/>
 
 </LinearLayout>

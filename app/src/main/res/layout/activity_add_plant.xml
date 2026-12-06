@@ -5,49 +5,75 @@
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:padding="24dp"
-    android:background="#F4F8F3">
+    android:gravity="center_horizontal"
+    android:background="#F7F5EC">
 
     <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="🌱 Add New Plant"
-        android:textSize="26sp"
+        android:text="🌿 Add New Plant"
+        android:textSize="28sp"
         android:textStyle="bold"
-        android:textColor="#2E7D32"
+        android:textColor="#355E3B"
         android:gravity="center"
-        android:layout_marginBottom="30dp" />
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="36dp" />
 
     <EditText
         android:id="@+id/plantNameInput"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="56dp"
         android:hint="Plant Name"
-        android:inputType="textCapWords" />
+        android:inputType="textCapWords"
+        android:padding="14dp"
+        android:backgroundTint="#789477"
+        android:textColor="#29432D"
+        android:textColorHint="#8A9486" />
 
     <EditText
         android:id="@+id/plantTypeInput"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="Plant Type (e.g. Rose, Cactus)"
+        android:layout_height="56dp"
+        android:hint="Plant Type (e.g. Flower, Herb, Succulent)"
         android:inputType="textCapWords"
-        android:layout_marginTop="16dp" />
-
+        android:padding="14dp"
+        android:layout_marginTop="18dp"
+        android:backgroundTint="#789477"
+        android:textColor="#29432D"
+        android:textColorHint="#8A9486" />
 
     <EditText
         android:id="@+id/wateringFrequencyInput"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="56dp"
         android:hint="Water Every (Days)"
         android:inputType="number"
-        android:layout_marginTop="16dp" />
-
-
+        android:padding="14dp"
+        android:layout_marginTop="18dp"
+        android:backgroundTint="#789477"
+        android:textColor="#29432D"
+        android:textColorHint="#8A9486" />
 
     <Button
         android:id="@+id/savePlantButton"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="56dp"
         android:text="Save Plant"
-        android:layout_marginTop="24dp" />
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:backgroundTint="#355E3B"
+        android:layout_marginTop="32dp" />
+
+    <Button
+        android:id="@+id/viewPlantsButton"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="View My Plants"
+        android:textColor="#355E3B"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:backgroundTint="#DCE8D7"
+        android:layout_marginTop="14dp" />
 
 </LinearLayout>

@@ -59,6 +59,7 @@ class PlantListActivity : AppCompatActivity() {
 
         list.setOnItemClickListener { _, _, position, _ ->
             val plant = plants.getOrNull(position)
+
             if (plant != null) {
                 showPlantDetails(plant)
             }
@@ -75,6 +76,13 @@ class PlantListActivity : AppCompatActivity() {
             .setPositiveButton("Close", null)
             .setNeutralButton("Edit") { _, _ ->
                 showEditDialog(plant)
+            }
+            .setNegativeButton("Delete") { _, _ ->
+                DeletePlant.showConfirmation(
+                    this,
+                    plant.name,
+                    reference?.child(plant.id)
+                )
             }
             .show()
     }
@@ -168,10 +176,12 @@ class PlantListActivity : AppCompatActivity() {
                         "Plant updated successfully!",
                         Toast.LENGTH_SHORT
                     ).show()
+
                     dialog.dismiss()
                 }
                 .addOnFailureListener {
                     saveButton.isEnabled = true
+
                     Toast.makeText(
                         this,
                         "Unable to update plant. Please try again.",
@@ -207,15 +217,20 @@ class PlantListActivity : AppCompatActivity() {
                     plants.add(
                         Plant(
                             child.key.orEmpty(),
-                            child.child("name").getValue(String::class.java).orEmpty(),
-                            child.child("type").getValue(String::class.java).orEmpty(),
-                            child.child("wateringFrequency").getValue(String::class.java).orEmpty()
+                            child.child("name")
+                                .getValue(String::class.java).orEmpty(),
+                            child.child("type")
+                                .getValue(String::class.java).orEmpty(),
+                            child.child("wateringFrequency")
+                                .getValue(String::class.java).orEmpty()
                         )
                     )
                 }
 
                 adapter.clear()
-                adapter.addAll(plants.map { "${it.name} — ${it.type}" })
+                adapter.addAll(
+                    plants.map { "${it.name} — ${it.type}" }
+                )
 
                 status.text = if (plants.isEmpty()) {
                     "No plants yet. Add your first plant!"
